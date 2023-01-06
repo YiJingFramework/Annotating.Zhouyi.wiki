@@ -189,7 +189,7 @@ PrintQian(newS);
 
 This package has two main uses.
 
-One is load the existed "stores" to get the texts more easily. 
+One is to load the existed "stores" so as to get the texts more easily. 
 
 For example (project `UseCaseConsulting`):
 
