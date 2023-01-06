@@ -1,6 +1,8 @@
+# 用例 Use Cases
+
 此包有两种主要用法。
 
-其一是读取现有的“仓库”，从而更方便地查找卦爻辞。
+其一是读取现有的“注解仓库”，从而更方便地查找卦爻辞。
 
 举例而言（ `UseCaseConsulting` 项目）：
 
@@ -72,7 +74,7 @@ Console.WriteLine();
  */
 ```
 
-那么，“仓库”从哪来呢？这就是包的第二个用法（ `UseCaseCreating` 项目）：
+那么，“注解仓库”从哪来呢？这就是包的第二个用法（ `UseCaseCreating` 项目）：
 
 ```csharp
 using System.Text.Json;
@@ -100,7 +102,7 @@ Console.WriteLine();
 // Ouput: {"n":"Test Store","t":["It is a test!"],"gn":[],"gp":[{"t":"Hexagram Index","e":[]},{"t":"Hexagram Name","e":[{"t":"111111","c":"Qian"}]},{"t":"Hexagram Text","e":[{"t":"111111","c":"Text of Qian here"}]},{"t":"Xiang (Hexagram)","e":[]},{"t":"Tuan","e":[]},{"t":"Wenyan","e":[]},{"t":"Hexagram Yong Text","e":[]},{"t":"Xiang (Yong)","e":[]}],"gl":[{"t":"Line Text","e":[{"t":"111111100000","c":"Line 1 of Qian"}]},{"t":"Xiang (Line)","e":[]}]}
 ```
 
-当然，也可以对现有的“仓库”进行修改（ `UseCaseEditing` 项目）：
+当然，也可以对现有的注解仓库进行修改（ `UseCaseEditing` 项目）：
 
 ```csharp
 using System.Diagnostics;
@@ -189,7 +191,7 @@ PrintQian(newS);
 
 This package has two main uses.
 
-One is to load the existed "stores" so as to get the texts more easily. 
+One is to load the existed "annotation stores" so as to get the texts more easily. 
 
 For example (project `UseCaseConsulting`):
 
@@ -261,7 +263,7 @@ Console.WriteLine();
  */
 ```
 
-Now, where does the "stores" comes from? And it is the second use (project `UseCaseCreating`):
+Now, where does the "annotation stores" comes from? And it is the second use (project `UseCaseCreating`):
 
 ```csharp
 using System.Text.Json;
@@ -289,7 +291,7 @@ Console.WriteLine();
 // Ouput: {"n":"Test Store","t":["It is a test!"],"gn":[],"gp":[{"t":"Hexagram Index","e":[]},{"t":"Hexagram Name","e":[{"t":"111111","c":"Qian"}]},{"t":"Hexagram Text","e":[{"t":"111111","c":"Text of Qian here"}]},{"t":"Xiang (Hexagram)","e":[]},{"t":"Tuan","e":[]},{"t":"Wenyan","e":[]},{"t":"Hexagram Yong Text","e":[]},{"t":"Xiang (Yong)","e":[]}],"gl":[{"t":"Line Text","e":[{"t":"111111100000","c":"Line 1 of Qian"}]},{"t":"Xiang (Line)","e":[]}]}
 ```
 
-Of course, we can modify the existed "stores" (project `UseCaseEditing`):
+Of course, we can modify the existed annotation stores (project `UseCaseEditing`):
 
 ```csharp
 using System.Diagnostics;
