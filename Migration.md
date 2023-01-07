@@ -108,7 +108,7 @@ if (!string.IsNullOrEmpty(newPath))
     File.WriteAllText(newPath, store.SerializeToJsonString());
 ```
 
-我们也会在 [v1.0.0 版本的 Release](https://github.com/YiJingFramework/YiJingFramework.Annotating.Zhouyi/releases/tag/v1.0.0) 中将上述代码所生成的程序给出，需要使用 dotnet 7 或更高版本的运行时运行。
+我们也会在 [v2.0.0 版本的 Release](https://github.com/YiJingFramework/YiJingFramework.Annotating.Zhouyi/releases/tag/v2.0.0) 中将上述代码所生成的程序给出，需要使用 dotnet 7 或更高版本的运行时运行。
 
 ---
 
@@ -220,4 +220,4 @@ if (!string.IsNullOrEmpty(newPath))
     File.WriteAllText(newPath, store.SerializeToJsonString());
 ```
 
-We will also put the program generated with the above code in the [Release of v1.0.0](https://github.com/YiJingFramework/YiJingFramework.Annotating.Zhouyi/releases/tag/v1.0.0). You can run it with dotnet runtime 7 or higher.
+We will also put the program generated with the above code in the [Release of v2.0.0](https://github.com/YiJingFramework/YiJingFramework.Annotating.Zhouyi/releases/tag/v2.0.0). You can run it with dotnet runtime 7 or higher.
