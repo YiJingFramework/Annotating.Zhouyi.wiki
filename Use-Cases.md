@@ -1,3 +1,7 @@
+> 为防编码问题，同时照顾对相关内容了解较浅的外国友人（这对我们来说应该大概或许是深入到血液中的 &doge ），除注释外，代码使用了全英语。考虑到用例也会涉及到很多类名和实际概念重名，中文反而更难说清，因此用例以全英文给出（就是懒不想写第二份）。若有难懂之处可以联系添加中文用例。
+
+All the codes could be found in the solution directory `UseCases`.
+
 This package has two main uses.
 
 One is to load the existed "annotation stores" so as to get the texts more easily. For example (project `UseCaseConsulting`):
@@ -62,28 +66,26 @@ Console.WriteLine($"{qian.Name}: {qian.Text}");
 Console.WriteLine($"The first line: {qian.FirstLine.LineText}");
 Console.WriteLine();
 
-/* 
- * Outputs:
- * Test Store
- * Qian: Text of Qian here
- * The first line: Line 1 of Qian
- */
+// Outputs:
+// Test Store
+// Qian: Text of Qian here
+// The first line: Line 1 of Qian
 ```
 
-But where does the "annotation stores" comes from? So it is the second use (project `UseCaseCreating`):
+So where does the "annotation stores" comes from? Now it is the second use (project `UseCaseCreating`):
 
 ```csharp
-using System.Text.Json;
-using YiJingFramework.Core;
 using YiJingFramework.Annotating.Zhouyi;
 using YiJingFramework.Annotating.Zhouyi.Entities;
+using YiJingFramework.PrimitiveTypes;
+using YiJingFramework.PrimitiveTypes.GuaWithFixedCount;
 
 var store = new ZhouyiStore(null) {
     Title = "Test Store"
 };
 store.Tags.Add("It is a test!");
 
-var qianPainting = new Painting(Enumerable.Repeat(YinYang.Yang, 6));
+var qianPainting = new GuaHexagram(Enumerable.Repeat(Yinyang.Yang, 6));
 var qian = new ZhouyiHexagram(qianPainting);
 qian.Name = "Qian";
 qian.Text = "Text of Qian here";
@@ -104,7 +106,7 @@ Of course, we can also modify the existed annotation stores (project `UseCaseEdi
 using System.Diagnostics;
 using YiJingFramework.Annotating.Zhouyi;
 
-void PrintQian(string storeString)
+static void PrintQian(string storeString)
 {
     var store = ZhouyiStore.DeserializeFromJsonString(storeString);
     var qian = store?.GetHexagramByName("qian");
@@ -156,11 +158,9 @@ var s = """
 """;
 
 PrintQian(s);
-/* 
- * Outputs:
- * Qian: Text of Qian here
- * The first line: Line 1 of Qian
- */
+// Outputs:
+// Qian: Text of Qian here
+// The first line: Line 1 of Qian
 
 var store = ZhouyiStore.DeserializeFromJsonString(s);
 Debug.Assert(store is not null);
@@ -175,9 +175,7 @@ store.UpdateStore(qian);
 var newS = store.SerializeToJsonString();
 
 PrintQian(newS);
-/* 
- * Outputs:
- * Qian: Text of Qian here
- * The first line: QQQQQQQQQQQ
- */
+// Outputs:
+// Qian: Text of Qian here
+// The first line: QQQQQQQQQQQ
 ```
