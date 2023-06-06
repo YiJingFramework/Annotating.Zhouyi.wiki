@@ -12,41 +12,43 @@ using YiJingFramework.Annotating.Zhouyi;
 
 var s = """
 {
-  "n": "Test Store",
-  "t": [
-    "It is a test!"
-  ],
-  "gp": [
-    {
-      "t": "Hexagram Name",
-      "e": [
+    "n": "Test Store",
+    "t": [
+        "It is a test!"
+    ],
+    "g": [
         {
-          "t": "111111",
-          "c": "Qian"
-        }
-      ]
-    },
-    {
-      "t": "Hexagram Text",
-      "e": [
+            "t": "Hexagram Index",
+            "e": []
+        },
         {
-          "t": "111111",
-          "c": "Text of Qian here"
-        }
-      ]
-    }
-  ],
-  "gl": [
-    {
-      "t": "Line Text",
-      "e": [
+            "t": "Hexagram Name",
+            "e": [
+                {
+                    "t": "111111",
+                    "c": "Qian"
+                }
+            ]
+        },
         {
-          "t": "111111100000",
-          "c": "Line 1 of Qian"
+            "t": "Hexagram Text",
+            "e": [
+                {
+                    "t": "111111",
+                    "c": "Text of Qian here"
+                }
+            ]
+        },
+        {
+            "t": "Line Text",
+            "e": [
+                {
+                    "t": "111111-0",
+                    "c": "Line 1 of Qian"
+                }
+            ]
         }
-      ]
-    }
-  ]
+    ]
 }
 """;
 
@@ -97,7 +99,7 @@ var s = store.SerializeToJsonString();
 Console.WriteLine(s);
 Console.WriteLine();
 
-// Ouput: {"n":"Test Store","t":["It is a test!"],"gs":[],"gp":[{"t":"Hexagram Index","e":[]},{"t":"Hexagram Name","e":[{"t":"111111","c":"Qian"}]},{"t":"Hexagram Text","e":[{"t":"111111","c":"Text of Qian here"}]},{"t":"Xiang (Hexagram)","e":[]},{"t":"Tuan","e":[]},{"t":"Wenyan","e":[]},{"t":"Hexagram Yong Text","e":[]},{"t":"Xiang (Yong)","e":[]}],"gl":[{"t":"Line Text","e":[{"t":"111111100000","c":"Line 1 of Qian"}]},{"t":"Xiang (Line)","e":[]}]}
+// Ouput: {"n":"Test Store","t":["It is a test!"],"g":[{"t":"Hexagram Index","e":[]},{"t":"Hexagram Name","e":[{"t":"111111","c":"Qian"}]},{"t":"Hexagram Text","e":[{"t":"111111","c":"Text of Qian here"}]},{"t":"Xiang (Hexagram)","e":[]},{"t":"Tuan","e":[]},{"t":"Wenyan","e":[]},{"t":"Line Text","e":[{"t":"111111-0","c":"Line 1 of Qian"}]},{"t":"Xiang (Line)","e":[]},{"t":"Hexagram Yong Text","e":[]},{"t":"Xiang (Yong)","e":[]}]}
 ```
 
 Of course, we can also modify the existed annotation stores (project `UseCaseEditing`):
@@ -119,41 +121,43 @@ static void PrintQian(string storeString)
 
 var s = """
 {
-  "n": "Test Store",
-  "t": [
-    "It is a test!"
-  ],
-  "gp": [
-    {
-      "t": "Hexagram Name",
-      "e": [
+    "n": "Test Store",
+    "t": [
+        "It is a test!"
+    ],
+    "g": [
         {
-          "t": "111111",
-          "c": "Qian"
-        }
-      ]
-    },
-    {
-      "t": "Hexagram Text",
-      "e": [
+            "t": "Hexagram Index",
+            "e": []
+        },
         {
-          "t": "111111",
-          "c": "Text of Qian here"
-        }
-      ]
-    }
-  ],
-  "gl": [
-    {
-      "t": "Line Text",
-      "e": [
+            "t": "Hexagram Name",
+            "e": [
+                {
+                    "t": "111111",
+                    "c": "Qian"
+                }
+            ]
+        },
         {
-          "t": "111111100000",
-          "c": "Line 1 of Qian"
+            "t": "Hexagram Text",
+            "e": [
+                {
+                    "t": "111111",
+                    "c": "Text of Qian here"
+                }
+            ]
+        },
+        {
+            "t": "Line Text",
+            "e": [
+                {
+                    "t": "111111-0",
+                    "c": "Line 1 of Qian"
+                }
+            ]
         }
-      ]
-    }
-  ]
+    ]
 }
 """;
 
