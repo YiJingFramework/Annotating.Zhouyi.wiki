@@ -1,7 +1,3 @@
-> 为防编码问题，同时照顾对相关内容了解较浅的外国友人（这对我们来说应该大概或许是深入到血液中的 &doge ），除注释外，代码使用了全英语。考虑到用例也会涉及到很多类名和实际概念重名，中文反而更难说清，因此用例以全英文给出（就是懒不想写第二份）。若有难懂之处可以联系添加中文用例。
-
-All the codes could be found in the solution directory `UseCases`.
-
 This package has two main uses.
 
 One is to load the existed "annotation stores" so as to get the texts more easily. For example (project `UseCaseConsulting`):

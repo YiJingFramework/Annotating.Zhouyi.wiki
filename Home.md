@@ -4,14 +4,14 @@ Welcome to the `YiJingFramework.Annotating.Zhouyi` wiki!
 
 `YiJingFramework.Annotating.Zhouyi` 是 `YiJingFramework` 系列库中的一个包。
 
-此包提供了一个适用于《周易》（含《易传》）的注解结构（注解结构，见[`YiJingFramework.Annotating`](https://github.com/YiJingFramework/YiJingFramework.Annotating/wiki)）。
+`YiJingFramework.Annotating.Zhouyi` 是 [YiJingFramework](https://github.com/YiJingFramework/YiJingFramework/wiki) 中的一个包。此包提供了一套针对《周易》与《易传》的注解仓库读写方案。
 
-[这里](./Use-Cases)提供了此包的一些用例。
+此 Wiki 的目录可以在侧边栏找到。
 
 ---
 
-`YiJingFramework.Annotating.Zhouyi` is one of the packages in `YiJingFramework` library (group).
+`YiJingFramework.Annotating.Zhouyi` is one of the packages of [YiJingFramework](https://github.com/YiJingFramework/YiJingFramework/wiki). This package provides a solution to read and write the annotation stores of Zhouyi and Yizhuan.
 
-This package provides a specialized annotation scheme (annotation scheme, see [`YiJingFramework.Annotating`](https://github.com/YiJingFramework/YiJingFramework.Annotating/wiki)) for Zhouyi (including Yizhuan).
+Contents of the Wiki are listed in the sidebar.
 
-[Here](./Use-Cases) are some use cases of this package.
+> The English document is still being maintained. The [Legacy Use Cases](./Legacy-Use-Cases) might help.
