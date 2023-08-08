@@ -121,7 +121,7 @@ await JsonSerializer.SerializeAsync(outputStream, store);
 
 > 当然，它不会主动删除 `AnnotationGroup` ，所以修改内部仓库可以让它体积更小。但是不建议这样做。
 
-再来一个到处《周易》全文的示例作为收尾吧：
+再来一个导出《周易》全文的示例作为收尾吧：
 
 ```csharp
 using System.Diagnostics;
