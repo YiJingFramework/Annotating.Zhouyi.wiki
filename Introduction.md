@@ -74,7 +74,7 @@ Console.WriteLine(upper[0]); // Yang
 Console.WriteLine(lower.Name); // 乾
 ```
 
-有时候我们会使用别人提供的注解仓库，而其中通常会包含系辞等内容。但是我们的最终应用里常常只需要卦爻辞，所以这里给一个清除此类注解的建议方案，从而展示一下相关的功能：
+通常，自己制作一个注解仓库是非常复杂的，正常情况下，我们会使用他人制作好的注解仓库。可以在[这里](./Known-Annotation-Stores)找到一些优秀的注解仓库。这些仓库中，通常会包含系辞等内容，但是我们的最终应用里有时候只需要卦爻辞，所以这里给一个清除不需要的注解的方案，从而展示一下相关的功能：
 
 ```csharp
 using System.Diagnostics;
@@ -119,7 +119,7 @@ using var outputStream = new FileStream("./zhouyi-for-MyApplication.json", FileM
 await JsonSerializer.SerializeAsync(outputStream, store);
 ```
 
-> 当然，它不会主动删除 `AnnotationGroup` ，所以修改内部仓库可以让它体积更小，但是不建议这样做。
+> 当然，它不会主动删除 `AnnotationGroup` ，所以修改内部仓库可以让它体积更小。但是不建议这样做。
 
 再来一个打印全文的示例作为收尾吧：
 
