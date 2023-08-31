@@ -14,7 +14,7 @@ var store = ZhouyiStore.DeserializeFromJsonString(storeString);
 Debug.Assert(store is not null);
 
 var qian = store.GetHexagram(GuaHexagram.Parse("111111"));
-Console.WriteLine(qian.Yong.LineText); // 见群龙无首吉
+Console.WriteLine(qian.Yong.YaoText); // 见群龙无首吉
 ```
 
 上例中，是下载了一个注解仓库，当然也可以直接读取本地文件。然后可以 `GetHexagram` 获取到 `ZhouyiHexagram` ，其中包括各种卦辞爻辞。
@@ -96,16 +96,16 @@ store.Tags.Add(
     $"此注解仓库专门为 MyApplication 进行过调整，可能缺少部分信息。" +
     $"原仓库：{storeUri}");
 
-for(int i = 0; i < 64; i++)
+for (int i = 0; i < 64; i++)
 {
     var gua = GuaHexagram.Parse(Convert.ToString(i, 2).PadLeft(6, '0'));
     var hexagram = store.GetHexagram(gua);
     hexagram.Xiang = null;
     hexagram.Tuan = null;
     hexagram.Wenyan = null;
-    foreach(var line in hexagram.EnumerateLines())
+    foreach (var yao in hexagram.EnumerateYaos())
     {
-        line.Xiang = null;
+        yao.Xiang = null;
     }
     store.UpdateStore(hexagram);
 }
@@ -163,27 +163,27 @@ void WriteGua(int index)
     output.WriteLine($"彖曰：{gua.Tuan}");
     output.WriteLine();
 
-    foreach (var line in gua.EnumerateLines(true))
+    foreach (var yao in gua.EnumerateYaos(true))
     {
-        if (line.LineText is null)
+        if (yao.YaoText is null)
             continue;
 
-        var yinyang = line.YinYang ?? gua.FirstLine.YinYang;
+        var yinyang = yao.YinYang ?? gua.FirstYao.YinYang;
         Debug.Assert(yinyang.HasValue);
         var yinyangString = yinyang.Value.IsYang ? "九" : "六";
-        output.WriteLine(line.LineIndex switch
+        output.WriteLine(yao.YaoIndex switch
         {
-            1 => $"初{yinyangString}：{line.LineText}",
-            2 => $"{yinyangString}二：{line.LineText}",
-            3 => $"{yinyangString}三：{line.LineText}",
-            4 => $"{yinyangString}四：{line.LineText}",
-            5 => $"{yinyangString}五：{line.LineText}",
-            6 => $"上{yinyangString}：{line.LineText}",
-            _ => $"用{yinyangString}：{line.LineText}",
+            1 => $"初{yinyangString}：{yao.YaoText}",
+            2 => $"{yinyangString}二：{yao.YaoText}",
+            3 => $"{yinyangString}三：{yao.YaoText}",
+            4 => $"{yinyangString}四：{yao.YaoText}",
+            5 => $"{yinyangString}五：{yao.YaoText}",
+            6 => $"上{yinyangString}：{yao.YaoText}",
+            _ => $"用{yinyangString}：{yao.YaoText}",
         });
         output.WriteLine();
 
-        output.WriteLine($"象曰：{line.Xiang}");
+        output.WriteLine($"象曰：{yao.Xiang}");
         output.WriteLine();
     }
 

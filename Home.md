@@ -14,4 +14,4 @@ Welcome to the `YiJingFramework.Annotating.Zhouyi` wiki!
 
 Contents of the Wiki are listed in the sidebar.
 
-> The English document is still being maintained. The [Legacy Use Cases](./Legacy-Use-Cases) might help.
+> Sorry but the English document is not in our plan currently because we are so poor at it. We will appreciate it if anyone can help us about that.
